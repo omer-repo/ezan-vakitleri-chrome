@@ -30,8 +30,7 @@
   ],
   "host_permissions": [
     "https://api.aladhan.com/*",
-    "https://namazvakitleri.diyanet.gov.tr/*",
-  "https://nv-api.com/*"
+    "https://nv-api.com/*"
   ],
   "content_security_policy": {
     "extension_pages": "script-src 'self'; object-src 'self'"

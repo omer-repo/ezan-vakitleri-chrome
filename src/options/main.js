@@ -19,12 +19,15 @@ const aladhanBlock = $("#aladhanBlock");
 const nvapiBlock = document.getElementById("nvapiBlock");
 const nvCountry = document.getElementById("nvCountry");
 const nvCity = document.getElementById("nvCity");
+// Manual city/country block (only for Aladhan)
+const cityCountryBlock = document.getElementById("cityCountryBlock");
 
 
 function toggleProviderBlocks() {
   const p = provider.value;
   aladhanBlock.style.display = (p === "aladhan") ? "block" : "none";
   nvapiBlock.style.display   = (p === "nvapi")   ? "block" : "none";
+  if (cityCountryBlock) cityCountryBlock.style.display = (p === "aladhan") ? "grid" : "none";
   if (p === "nvapi") { loadNvCountries(); }
 }
 provider.addEventListener("change", toggleProviderBlocks);
