@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Ezan Vakitleri"
+  },
+  "extShort": {
+    "message": "Ezan Vakitleri"
+  },
+  "extDesc": {
+    "message": "Günlük ezan vakitlerini alır, rozet ve popup'ta gösterir."
+  },
+  "actionTitle": {
+    "message": "Ezan Vakitleri"
+  }
+}

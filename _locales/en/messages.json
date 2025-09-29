@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Prayer Times"
+  },
+  "extShort": {
+    "message": "Prayer Times"
+  },
+  "extDesc": {
+    "message": "Fetches daily prayer times and shows them in badge and popup."
+  },
+  "actionTitle": {
+    "message": "Prayer Times"
+  }
+}

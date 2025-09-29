@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ayarlar</title>
+    <style>
+      body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 16px; max-width: 640px; }
+      label { display: block; margin: 12px 0 4px; }
+      input, select { width: 100%; padding: 8px; box-sizing: border-box; }
+      .row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+      .row3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
+      .actions { margin-top: 16px; display: flex; gap: 8px; }
+      button { padding: 8px 12px; cursor: pointer; }
+      .note { color: #555; font-size: 12px; margin-top: 12px;}
+      .toggle { display:flex; align-items:center; gap:8px; }
+      .card { border:1px solid #e5e7eb; border-radius:10px; padding:12px; margin-top:12px; }
+      h2 { font-size:14px; margin:4px 0 8px; }
+    </style>
+  </head>
+  <body>
+    <h1>Ayarlar</h1>
+<div class="row3">
+  <div>
+    <label>Dil / Language</label>
+    <select id="lang">
+      <option value="tr">Türkçe</option>
+      <option value="en">English</option>
+    </select>
+  </div>
+  <div>
+    <label>Sağlayıcı / Provider</label>
+    <select id="provider">
+      <option value="nvapi">Diyanet</option>
+      <option value="aladhan">Aladhan</option>
+    </select>
+  </div>
+  <div>
+    <label>Yenileme (dk)</label>
+    <input id="refresh" type="number" min="15" step="5" placeholder="60" />
+  </div>
+</div>
+
+    <div class="row">
+      <div>
+        <label>Şehir</label>
+        <input id="city" placeholder="Istanbul" />
+      </div>
+      <div>
+        <label>Ülke</label>
+        <input id="country" placeholder="Turkey" />
+      </div>
+    </div>
+
+    <div id="aladhanBlock" class="card">
+      <h2>Aladhan Ayarları</h2>
+      <label>Hesaplama Metodu</label>
+      <select id="method">
+        <option value="13">Diyanet (TR)</option>
+        <option value="3">Muslim World League</option>
+        <option value="5">Egyptian General Authority</option>
+        <option value="2">Islamic Society of North America</option>
+      </select>
+    </div>
+
+
+	
+	<div id="nvapiBlock" class="card">
+  <h2>Diyanet</h2>
+  <label>Ülke</label>
+  <select id="nvCountry"></select>
+
+  <label>Şehir/İlçe</label>
+  <select id="nvCity"></select>
+</div>
+
+    <div class="card">
+      <h2>Bildirimler ve Rozet</h2>
+      <div class="row">
+        <div class="toggle">
+          <input type="checkbox" id="notifyEnabled" />
+          <label for="notifyEnabled">Bildirimler açık</label>
+        </div>
+        <div>
+          <label>Bildirim ne kadar önce (dk)</label>
+          <input id="notifyBeforeMinutes" type="number" min="0" step="1" placeholder="10" />
+        </div>
+      </div>
+      <div class="toggle" style="margin-top:8px;">
+        <input type="checkbox" id="badgeCountdown" />
+        <label for="badgeCountdown">Rozette kalan süreyi göster</label>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="save">Kaydet</button>
+      <button id="fetch">Şimdi Güncelle</button>
+    </div>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
